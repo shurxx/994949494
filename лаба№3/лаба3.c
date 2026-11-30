@@ -1,6 +1,40 @@
 #include<stdio.h>
 #include<Windows.h>
+#include <stdio.h>
+#include <Windows.h>
 
+void main()
+{
+	SetConsoleCP(1251);
+	SetConsoleOutputCP(1251);
+	printf("Температура в Новоульяновске\n");
+	int t;
+	printf("Мороз: 0 и ниже\n");
+	printf("Холодно: +1...+18\n");
+	printf("Тепло: +19...+26\n");
+	printf("Жарко: +27...35\n");
+
+	scanf_s("%d", &t);
+
+	if (t <= 0)
+	{
+		printf("Мороз");
+	}
+	if ((1 <= t) && (t <= 18))
+	{
+		printf("Холодно");
+	}
+	if ((19 <= t) && (t <= 26))
+	{
+		printf("Тепло");
+	}
+	if ((26 < t) && (t <= 35))
+	{
+		printf("Жарко");
+	}
+
+
+}
 void print1_10()
 {
 	int a = 1;
