@@ -1,6 +1,30 @@
 #include<stdio.h>
 #include<Windows.h>
 #include <stdio.h>
+#include <math.h>
+#include <Windows.h>
+
+void main()
+{
+	SetConsoleCP(1251);
+	SetConsoleOutputCP(1251);
+
+	float s, n, p;
+	printf("¬ведите сумму кредита\n");
+	scanf_s("%f", &s);
+
+	printf("¬ведите срок кредита\n");
+	scanf_s("%f", &n);
+
+	printf("¬ведите процентную ставку\n");
+	scanf_s("%f", &p);
+
+
+
+	printf("ќбща€ выплата: %.2f руб\n", s * (1 + p / 100 * n));
+	printf("ѕереплата: %.2f руб.\n", s * (1 + p / 100 * n) - s);
+}
+#include <stdio.h>
 #include <Windows.h>
 
 void main()
